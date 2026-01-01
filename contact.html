@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - The Clothing Store</title>
+  <link rel="stylesheet" href="styles.css">
+<script src="script.js"></script>
+  <style>
+
+    /* Contact Section */
+    .contact-section {
+      padding: 40px;
+      background-color: #f4f4f4;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    input, textarea {
+      width: 300px;
+      padding: 10px;
+      margin: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      width: 150px;
+      padding: 10px;
+      background-color: #f39c12;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #e67e22;
+    }
+ 
+
+
+
+  </style>
+</head>
+<body>
+<!-- Header -->
+<header>
+  <nav class="navbar">
+    <div class="logo">
+      <a href="#">The Clothing Store</a>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+
+      <li class="has-dropdown">
+        <a href="#">Collection</a>
+        <div class="dropdown">
+          <a href="men.html">Men</a>
+          <a href="women.html">Women</a>
+          <a href="kids.html">Kids</a>
+        </div>
+      </li>
+
+     
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="signup.html">Signup</a></li>
+      <li>
+  <li class="cart-wrapper">
+  <div class="cart" onclick="toggleCart()">
+    🛒
+    <span class="cart-count" id="cartCount">0</span>
+  </div>
+
+  <!-- Cart Dropdown -->
+  <div class="cart-dropdown" id="cartDropdown">
+    <h4>Cart Items</h4>
+    <ul id="cartItems"></ul>
+    <p id="emptyCart">Cart is empty</p>
+  </div>
+</li>
+
+</li>
+
+    </ul>
+
+    <div class="hamburger" onclick="toggleMenu()">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+  </nav>
+</header>
+      
+<main>
+  <!-- Contact Section -->
+  <section class="contact-section">
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+  <input type="text" placeholder="Name" required>
+  <input type="email" placeholder="Email" required>
+  <textarea placeholder="Your Message" rows="4" required></textarea>
+  <button type="submit">Send Message</button>
+</form>
+
+  </section></section>
+</main>
+<!-- Footer -->
+<footer>
+  <p>&copy; 2026 The Clothing Store. All Rights Reserved.</p>
+  <a href="#">Privacy Policy</a>
+  <a href="#">Terms</a>
+  <a href="contact.html">Contact</a>
+</footer>
+<script>
+const contactForm = document.getElementById('contactForm');
+
+contactForm.addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert('Thank you! Your message has been sent.');
+    contactForm.reset();
+});
+</script>
+</body>
+</html>

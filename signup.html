@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signup - The Clothing Store</title>
+  <link rel="stylesheet" href="styles.css">
+<script src="script.js"></script>
+  <style>
+    /* General Styles */
+   
+    /* Container for Signup Form */
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 80vh;
+      background-color: white;
+    }
+
+    .form-container {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      width: 400px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 24px;
+    }
+
+    input[type="text"], input[type="email"], input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background-color: #f39c12;
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #e67e22;
+    }
+
+    .form-footer {
+      text-align: center;
+      margin-top: 10px;
+    }
+    .has-dropdown {
+  position: relative;
+}
+
+
+
+    .form-footer a {
+      color: #3498db;
+      text-decoration: none;
+    }
+
+    .form-footer a:hover {
+      color: #2980b9;
+    }
+  </style>
+</head>
+<body>
+
+ <!-- Header -->
+<header>
+  <nav class="navbar">
+    <div class="logo">
+      <a href="#">The Clothing Store</a>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+
+      <li class="has-dropdown">
+        <a href="#">Collection</a>
+        <div class="dropdown">
+          <a href="men.html">Men</a>
+          <a href="women.html">Women</a>
+          <a href="kids.html">Kids</a>
+        </div>
+      </li>
+
+     
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="signup.html">Signup</a></li>
+      <li>
+  <li class="cart-wrapper">
+  <div class="cart" onclick="toggleCart()">
+    🛒
+    <span class="cart-count" id="cartCount">0</span>
+  </div>
+
+  <!-- Cart Dropdown -->
+  <div class="cart-dropdown" id="cartDropdown">
+    <h4>Cart Items</h4>
+    <ul id="cartItems"></ul>
+    <p id="emptyCart">Cart is empty</p>
+  </div>
+</li>
+
+</li>
+
+    </ul>
+
+    <div class="hamburger" onclick="toggleMenu()">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+  </nav>
+</header>
+      
+  <!-- Container for Signup Form -->
+  <div class="container">
+    <div class="form-container">
+      <h2>Create an Account</h2>
+      <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Password" required>
+        <input type="password" placeholder="Confirm Password" required>
+        <button type="submit">Sign Up</button>
+      </form>
+      <div class="form-footer">
+        <p>Already have an account? <a href="login.html">Login here</a></p>
+      </div>
+    </div>
+  </div>
+<!-- Footer -->
+<footer>
+  <p>&copy; 2026 The Clothing Store. All Rights Reserved.</p>
+  <a href="#">Privacy Policy</a>
+  <a href="#">Terms</a>
+  <a href="#">Contact</a>
+</footer>
+<script>
+  // Select the form
+  const signupForm = document.querySelector('.form-container form');
+
+  signupForm.addEventListener('submit', function(e) {
+    e.preventDefault(); // Prevent form from submitting/refreshing
+    alert('Signup successful!'); // Alert message
+    signupForm.reset(); // Optional: clears the form
+  });
+</script>
+
+</body>
+</html>
